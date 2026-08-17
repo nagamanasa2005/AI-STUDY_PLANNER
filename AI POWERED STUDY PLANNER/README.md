@@ -361,7 +361,7 @@ Add screenshots of:
 
 # 👨‍💻 Author
 
-**Soujanya Guvvala**
+**PUNATI NAGAMANASA**
 
 Department of Artificial Intelligence and Data Science
 
